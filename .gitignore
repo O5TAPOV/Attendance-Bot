@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build
+dist/
+build/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database
+backend/data/db.json
+backend/data/
+
+# Google Credentials
+google-credentials.json
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+~$*
+.lock-wscript
+.DS_Store
+Thumbs.db
+extracted_*
+coords.json
+all_coords.json
+
+# Source files
+*.pdf
+*.xlsx
+*.xls
+*.csv
+
+# Office temporary files
+*.tmp
+
+# Secrets and local data
+service-account.json
+*.service-account.json
+backend/data/
